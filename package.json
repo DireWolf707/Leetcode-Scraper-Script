@@ -1,0 +1,10 @@
+{
+  "name": "nlp-project",
+  "version": "1.0.0",
+  "main": "scrap.js",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "fast-csv": "^5.0.2"
+  }
+}
